@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>your name</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div>
+        <h1>your name</h1>
+    </div>
+    <div>
+        <img id="photo" src="photo.jpg" alt="">
+    </div>
+    <div>
+        <h2>
+            Favorite Music Artists
+        </h2>
+        <ul>
+            <li>
+                i
+            </li>
+            <li>
+                dont
+            </li>
+            <li>
+                know
+            </li>
+            <li>
+                what
+            </li>
+            <li>
+                are
+            </li>
+        </ul>
+    </div>
+    <div>
+        <h2>
+            Favorite Films
+        </h2>
+        <ol>
+            <li>
+                you
+            </li>
+            <li>
+                talking
+            </li>
+            <li>
+                about
+            </li>
+            <li>
+                that
+            </li>
+            <li>
+                movie
+            </li>
+        </ol>
+    </div>
+    <div>
+        <a href="https://www.meta.com/">My Profile</a>
+    </div>
+</body>
+
+</html>
